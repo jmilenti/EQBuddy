@@ -82,6 +82,49 @@
   "repeatable": false
  },
  {
+  "name": "A sealed letter",
+  "url": "https://eqlwiki.com/A_sealed_letter",
+  "startZone": "",
+  "questGiver": "",
+  "minLevel": 0,
+  "classes": "",
+  "items": [
+   {
+    "name": "Peacekeeper Staff",
+    "qty": 1
+   }
+  ],
+  "rewards": [],
+  "categories": [
+   "Cleric Quests",
+   "Erudin",
+   "Paladin Quests"
+  ],
+  "relatedZones": [],
+  "era": "Classic",
+  "repeatable": false
+ },
+ {
+  "name": "Acquire a Mark of Karana",
+  "url": "https://eqlwiki.com/Acquire_a_Mark_of_Karana",
+  "startZone": "Surefall Glade",
+  "questGiver": "Qaelin Hailstorm",
+  "minLevel": 1,
+  "classes": "Any; requires Karana as your active deity.",
+  "items": [],
+  "rewards": [
+   "Mark of Karana"
+  ],
+  "categories": [
+   "Fletching Quests",
+   "Karana Quests",
+   "Surefall Glade"
+  ],
+  "relatedZones": [],
+  "era": "Classic",
+  "repeatable": false
+ },
+ {
   "name": "Acumen Mask Quest",
   "url": "https://eqlwiki.com/Acumen_Mask_Quest",
   "startZone": "Temple of Solusek Ro",
@@ -219,6 +262,26 @@
   ],
   "relatedZones": [
    "Steamfont Mountains"
+  ],
+  "era": "Classic",
+  "repeatable": false
+ },
+ {
+  "name": "Alchemical Solution",
+  "url": "https://eqlwiki.com/Alchemical_Solution",
+  "startZone": "",
+  "questGiver": "Dorian G`Wyn",
+  "minLevel": 10,
+  "classes": "ALL",
+  "items": [],
+  "rewards": [
+   "What's going on here?"
+  ],
+  "categories": [
+   "Lake Nerius"
+  ],
+  "relatedZones": [
+   "Lavastorm Mountains"
   ],
   "era": "Classic",
   "repeatable": false
@@ -370,10 +433,6 @@
     "qty": 1
    },
    {
-    "name": "A Dark Cauldron",
-    "qty": 1
-   },
-   {
     "name": "A Locket",
     "qty": 1
    },
@@ -383,6 +442,10 @@
    },
    {
     "name": "Cyclops Skull",
+    "qty": 1
+   },
+   {
+    "name": "Dark Cauldron",
     "qty": 1
    },
    {
@@ -1244,6 +1307,23 @@
   "repeatable": false
  },
  {
+  "name": "Bard Plane of Sky Tests",
+  "url": "https://eqlwiki.com/Bard_Plane_of_Sky_Tests",
+  "startZone": "",
+  "questGiver": "",
+  "minLevel": 0,
+  "classes": "",
+  "items": [],
+  "rewards": [],
+  "categories": [
+   "Bard Quests",
+   "Plane of Sky"
+  ],
+  "relatedZones": [],
+  "era": "Classic",
+  "repeatable": false
+ },
+ {
   "name": "Bard Reports",
   "url": "https://eqlwiki.com/Bard_Reports",
   "startZone": "Qeynos",
@@ -1659,6 +1739,23 @@
   "repeatable": false
  },
  {
+  "name": "Beastlord Plane of Sky Tests",
+  "url": "https://eqlwiki.com/Beastlord_Plane_of_Sky_Tests",
+  "startZone": "",
+  "questGiver": "",
+  "minLevel": 0,
+  "classes": "",
+  "items": [],
+  "rewards": [],
+  "categories": [
+   "Beastlord Quests",
+   "Plane of Sky"
+  ],
+  "relatedZones": [],
+  "era": "Classic",
+  "repeatable": false
+ },
+ {
   "name": "Become PvP (Ak'Anon)",
   "url": "https://eqlwiki.com/Become_PvP_%28Ak%27Anon%29",
   "startZone": "Ak'Anon",
@@ -1948,6 +2045,23 @@
   "relatedZones": [
    "Freeport"
   ],
+  "era": "Classic",
+  "repeatable": false
+ },
+ {
+  "name": "Berserker Plane of Sky Tests",
+  "url": "https://eqlwiki.com/Berserker_Plane_of_Sky_Tests",
+  "startZone": "",
+  "questGiver": "",
+  "minLevel": 0,
+  "classes": "",
+  "items": [],
+  "rewards": [],
+  "categories": [
+   "Berserker Quests",
+   "Plane of Sky"
+  ],
+  "relatedZones": [],
   "era": "Classic",
   "repeatable": false
  },
@@ -2464,7 +2578,7 @@
   "relatedZones": [
    "Innothule Swamp"
   ],
-  "era": "",
+  "era": "Classic",
   "repeatable": false
  },
  {
@@ -2662,18 +2776,25 @@
   "questGiver": "Styria Fearnon",
   "minLevel": 20,
   "classes": "?",
-  "items": [],
+  "items": [
+   {
+    "name": "Bracers of Erollisi",
+    "qty": 1
+   }
+  ],
   "rewards": [
    "Aviak Feather",
+   "Broad Sword",
    "Conch Shell",
    "Fishing Spear",
-   "Kiola Nut"
+   "Kiola Nut",
+   "Targ Shield"
   ],
   "categories": [
    "Ocean of Tears"
   ],
   "relatedZones": [],
-  "era": "",
+  "era": "Classic",
   "repeatable": false
  },
  {
@@ -3224,6 +3345,41 @@
   "repeatable": false
  },
  {
+  "name": "Call for Aid",
+  "url": "https://eqlwiki.com/Call_for_Aid",
+  "startZone": "",
+  "questGiver": "Nikko Canti",
+  "minLevel": 0,
+  "classes": "ALL",
+  "items": [
+   {
+    "name": "A Curt Dismissal",
+    "qty": 1
+   },
+   {
+    "name": "Exorbitant Commission",
+    "qty": 1
+   },
+   {
+    "name": "Ordination of Might",
+    "qty": 1
+   }
+  ],
+  "rewards": [
+   "Unfortunate news"
+  ],
+  "categories": [
+   "Lake Nerius"
+  ],
+  "relatedZones": [
+   "Neriak - Commons",
+   "North Freeport",
+   "The Temple of Solusek Ro"
+  ],
+  "era": "Classic",
+  "repeatable": false
+ },
+ {
   "name": "Call of Flame Quest",
   "url": "https://eqlwiki.com/Call_of_Flame_Quest",
   "startZone": "Greater Faydark",
@@ -3328,7 +3484,7 @@
    "Karnor's Castle",
    "Trakanon's Teeth"
   ],
-  "era": "",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -3815,7 +3971,7 @@
    "The Estate of Unrest",
    "The Feerrott"
   ],
-  "era": "Temple",
+  "era": "Classic",
   "repeatable": false
  },
  {
@@ -4272,7 +4428,7 @@
    "The Overthere"
   ],
   "relatedZones": [],
-  "era": "",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -4294,7 +4450,7 @@
    "Firiona Vie"
   ],
   "relatedZones": [],
-  "era": "",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -4461,7 +4617,7 @@
    "Rathe Mountains",
    "The Feerrott"
   ],
-  "era": "",
+  "era": "Classic",
   "repeatable": false
  },
  {
@@ -4473,7 +4629,7 @@
   "classes": "All",
   "items": [
    {
-    "name": "Lizard Meat",
+    "name": "Ogre Head",
     "qty": 1
    }
   ],
@@ -4481,6 +4637,7 @@
    "Crude Stein",
    "Ogre War Maul",
    "Pearl",
+   "Ringmail Armor Set",
    "Warhammer"
   ],
   "categories": [
@@ -4490,7 +4647,7 @@
   "relatedZones": [
    "Neriak"
   ],
-  "era": "",
+  "era": "Classic",
   "repeatable": false
  },
  {
@@ -6652,8 +6809,8 @@
  {
   "name": "Darkforge Armor Quests",
   "url": "https://eqlwiki.com/Darkforge_Armor_Quests",
-  "startZone": "Temple of Solusek Ro",
-  "questGiver": "an undead knight",
+  "startZone": "Temple of Solusek Ro, Mistmoore Castle",
+  "questGiver": "An Undead Knight, An undead knight (Mistmoore)",
   "minLevel": 33,
   "classes": "Shadow Knight",
   "items": [
@@ -6753,7 +6910,14 @@
   ],
   "relatedZones": [
    "Cazic Thule",
-   "Steamfont Mountains"
+   "East Freeport",
+   "Greater Faydark",
+   "Lesser Faydark",
+   "Northern Desert of Ro",
+   "Northern Karana",
+   "Solusek's Eye",
+   "Steamfont Mountains",
+   "West Freeport"
   ],
   "era": "Classic",
   "repeatable": false
@@ -8891,6 +9055,24 @@
   "repeatable": false
  },
  {
+  "name": "Escort the Cargo Clockwork",
+  "url": "https://eqlwiki.com/Escort_the_Cargo_Clockwork",
+  "startZone": "",
+  "questGiver": "Jarah Reskan",
+  "minLevel": 0,
+  "classes": "ALL",
+  "items": [],
+  "rewards": [],
+  "categories": [
+   "Ak'Anon"
+  ],
+  "relatedZones": [
+   "Steamfont Mountains"
+  ],
+  "era": "",
+  "repeatable": false
+ },
+ {
   "name": "Essence Lens Quest",
   "url": "https://eqlwiki.com/Essence_Lens_Quest",
   "startZone": "Western Wastes",
@@ -9087,7 +9269,19 @@
     "qty": 1
    },
    {
+    "name": "Emerald Shard",
+    "qty": 1
+   },
+   {
     "name": "Froglok Leg",
+    "qty": 1
+   },
+   {
+    "name": "H.K. 106",
+    "qty": 1
+   },
+   {
+    "name": "Sealed Note",
     "qty": 1
    }
   ],
@@ -9103,8 +9297,7 @@
    "Greater Faydark",
    "High Keep",
    "Misty Thicket",
-   "Qeynos",
-   "Rivervale"
+   "Qeynos"
   ],
   "era": "",
   "repeatable": false
@@ -9116,24 +9309,19 @@
   "questGiver": "Fabian",
   "minLevel": 30,
   "classes": "All",
-  "items": [
-   {
-    "name": "Bag of Troll Guts",
-    "qty": 1
-   }
-  ],
+  "items": [],
   "rewards": [
    "Faction"
   ],
   "categories": [
    "All Classes Quests",
-   "East Freeport"
+   "Freeport"
   ],
   "relatedZones": [
    "North Karana",
    "South Qeynos"
   ],
-  "era": "",
+  "era": "Classic",
   "repeatable": false
  },
  {
@@ -9779,7 +9967,12 @@
   "questGiver": "Enic Ruklin",
   "minLevel": 3,
   "classes": "All",
-  "items": [],
+  "items": [
+   {
+    "name": "Koalindl Fish",
+    "qty": 1
+   }
+  ],
   "rewards": [
    "Band of Rodcet Nife",
    "Prayer Beads"
@@ -9893,6 +10086,8 @@
   "classes": "?",
   "items": [],
   "rewards": [
+   "Bronze Warhammer",
+   "Small Leather Boots",
    "Small Leather Wristbands"
   ],
   "categories": [
@@ -10034,7 +10229,12 @@
   "questGiver": "Gindlin Toxfodder",
   "minLevel": 8,
   "classes": "All",
-  "items": [],
+  "items": [
+   {
+    "name": "Spider Venom Sac",
+    "qty": 1
+   }
+  ],
   "rewards": [
    "Spider Venom"
   ],
@@ -10111,23 +10311,26 @@
   "questGiver": "Larsk Juton",
   "minLevel": 10,
   "classes": "All",
-  "items": [],
+  "items": [
+   {
+    "name": "Gnoll Head",
+    "qty": 1
+   }
+  ],
   "rewards": [
-   "Gnoll Head",
    "Medal of Merit",
-   "Raw Hide Tunic",
-   "Raw-hide Tunic",
-   "a tattered note"
+   "Raw-hide Tunic"
   ],
   "categories": [
    "All Classes Quests",
+   "Qeynos",
    "Surefall Glade"
   ],
   "relatedZones": [
    "Qeynos",
    "Qeynos Hills"
   ],
-  "era": "",
+  "era": "Classic",
   "repeatable": false
  },
  {
@@ -12504,6 +12707,33 @@
   "repeatable": false
  },
  {
+  "name": "Hate, Betrayal, and Trust",
+  "url": "https://eqlwiki.com/Hate%2C_Betrayal%2C_and_Trust",
+  "startZone": "",
+  "questGiver": "Retainer Ozval",
+  "minLevel": 46,
+  "classes": "ALL",
+  "items": [
+   {
+    "name": "Blessing of the Betrayer",
+    "qty": 1
+   }
+  ],
+  "rewards": [
+   "Nektropos Castle"
+  ],
+  "categories": [
+   "Lake_Nerius"
+  ],
+  "relatedZones": [
+   "Ak'Anon",
+   "Lake Nerius",
+   "Northern Felwithe"
+  ],
+  "era": "Classic",
+  "repeatable": false
+ },
+ {
   "name": "Head of Granin O'Gill",
   "url": "https://eqlwiki.com/Head_of_Granin_O%27Gill",
   "startZone": "Halas",
@@ -12584,7 +12814,7 @@
   "classes": "All",
   "items": [
    {
-    "name": "Piranha Tooth",
+    "name": "Bixie Stinger",
     "qty": 1
    }
   ],
@@ -12592,7 +12822,12 @@
   "categories": [
    "Rivervale"
   ],
-  "relatedZones": [],
+  "relatedZones": [
+   "Kithicor Forest",
+   "Misty Thicket",
+   "Rivervale",
+   "West Commonlands"
+  ],
   "era": "Classic",
   "repeatable": false
  },
@@ -12863,11 +13098,7 @@
   "classes": "Warrior, Rogue, Monk, Paladin, Shadow Knight, Cleric, Ranger, Bard",
   "items": [
    {
-    "name": "Hero Bracers",
-    "qty": 1
-   },
-   {
-    "name": "Minotaur Hero Shackles",
+    "name": "Rusty Two Handed Battle Axe",
     "qty": 1
    }
   ],
@@ -12947,10 +13178,22 @@
   "name": "Hollow Skull Quest",
   "url": "https://eqlwiki.com/Hollow_Skull_Quest",
   "startZone": "",
-  "questGiver": "",
-  "minLevel": 0,
-  "classes": "",
+  "questGiver": "Yiz Pon",
+  "minLevel": 25,
+  "classes": "Enchanter, Magician, Necromancer, Wizard",
   "items": [
+   {
+    "name": "Hollow Skull (Skull of Wun Toque)",
+    "qty": 1
+   },
+   {
+    "name": "Jeweled Skull",
+    "qty": 1
+   },
+   {
+    "name": "Large Ruby",
+    "qty": 1
+   },
    {
     "name": "Ruby Pendant",
     "qty": 1
@@ -12958,15 +13201,29 @@
    {
     "name": "Torn Parchment",
     "qty": 1
+   },
+   {
+    "name": "Torn Parchment (Letter to Hyrill Pon)",
+    "qty": 1
    }
   ],
-  "rewards": [],
+  "rewards": [
+   "Jeweled Skull"
+  ],
   "categories": [
+   "Enchanter Quests",
+   "Magician Quests",
+   "Necromancer Quests",
    "Western Plains of Karana",
    "Wizard Quests"
   ],
-  "relatedZones": [],
-  "era": "",
+  "relatedZones": [
+   "Freeport",
+   "Innothule Swamp",
+   "Southern Karana",
+   "Splitpaw Lair"
+  ],
+  "era": "Classic",
   "repeatable": false
  },
  {
@@ -13252,7 +13509,7 @@
    "Innothule Swamp",
    "Neriak"
   ],
-  "era": "",
+  "era": "Classic",
   "repeatable": false
  },
  {
@@ -14422,6 +14679,7 @@
    "Ringmail Neckguard",
    "Ringmail Sleeves",
    "Serpentskin Eyepatch",
+   "Short Sword",
    "Sleek Black Cape",
    "Small Bronze Breastplate",
    "Small Bronze Collar",
@@ -14508,7 +14766,7 @@
   "startZone": "Erudin",
   "questGiver": "Tiam Khonsir",
   "minLevel": 6,
-  "classes": "Paladin, others?",
+  "classes": "All",
   "items": [
    {
     "name": "Kobold Molar",
@@ -15125,7 +15383,12 @@
   "questGiver": "Soonog",
   "minLevel": 1,
   "classes": "All (Ogre)",
-  "items": [],
+  "items": [
+   {
+    "name": "Lizard Meat",
+    "qty": 1
+   }
+  ],
   "rewards": [
    "Faction",
    "Rusty Two Handed Sword"
@@ -15171,13 +15434,18 @@
   "questGiver": "Horgus",
   "minLevel": 1,
   "classes": "All (Ogre)",
-  "items": [],
+  "items": [
+   {
+    "name": "Lizard Tail",
+    "qty": 1
+   }
+  ],
   "rewards": [
    "Faction",
-   "Raw-Hide Armor Set"
+   "Raw-Hide Armor Set",
+   "Tattered Armor Set"
   ],
   "categories": [
-   "All Classes Quests",
    "Oggok"
   ],
   "relatedZones": [
@@ -15420,6 +15688,14 @@
   "classes": "Magician",
   "items": [
    {
+    "name": "A Broom",
+    "qty": 1
+   },
+   {
+    "name": "A Shovel",
+    "qty": 1
+   },
+   {
     "name": "Blazing Wand",
     "qty": 1
    },
@@ -15509,6 +15785,10 @@
    },
    {
     "name": "Tears of Erollisi",
+    "qty": 1
+   },
+   {
+    "name": "Token of Mastery",
     "qty": 1
    },
    {
@@ -15860,7 +16140,7 @@
    "The Overthere"
   ],
   "relatedZones": [],
-  "era": "",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -15882,7 +16162,7 @@
    "Magician Quests"
   ],
   "relatedZones": [],
-  "era": "",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -16417,6 +16697,36 @@
   "categories": [],
   "relatedZones": [],
   "era": "Classic",
+  "repeatable": false
+ },
+ {
+  "name": "Militia Seals",
+  "url": "https://eqlwiki.com/Militia_Seals",
+  "startZone": "",
+  "questGiver": "Guard Jup",
+  "minLevel": 35,
+  "classes": "All",
+  "items": [
+   {
+    "name": "Militia Crate",
+    "qty": 1
+   }
+  ],
+  "rewards": [
+   "Twisted Silver Torque"
+  ],
+  "categories": [
+   "All Classes Quests",
+   "Broken Skull Rock",
+   "Dulak's Harbor",
+   "Gulf of Gunthak",
+   "West Freeport"
+  ],
+  "relatedZones": [
+   "Dulak's Harbor",
+   "Gulf of Gunthak"
+  ],
+  "era": "Velious",
   "repeatable": false
  },
  {
@@ -17580,7 +17890,7 @@
   "name": "More Help for Innoruuk",
   "url": "https://eqlwiki.com/More_Help_for_Innoruuk",
   "startZone": "Grobb",
-  "questGiver": "Kaglari",
+  "questGiver": "Bregna",
   "minLevel": 1,
   "classes": "All",
   "items": [
@@ -17704,7 +18014,7 @@
   "rewards": [],
   "categories": [],
   "relatedZones": [],
-  "era": "",
+  "era": "Classic",
   "repeatable": false
  },
  {
@@ -17814,10 +18124,6 @@
    },
    {
     "name": "Silver Disc",
-    "qty": 1
-   },
-   {
-    "name": "Slime Blood of Cazic Thule",
     "qty": 1
    },
    {
@@ -19118,7 +19424,7 @@
  {
   "name": "Orc Scalp Collecting",
   "url": "https://eqlwiki.com/Orc_Scalp_Collecting",
-  "startZone": "Highpass_Hold",
+  "startZone": "Highpass Hold",
   "questGiver": "Captain Ashlan",
   "minLevel": 1,
   "classes": "All",
@@ -19136,7 +19442,11 @@
    "Highpass Hold",
    "Repeatable Turn-in Quests"
   ],
-  "relatedZones": [],
+  "relatedZones": [
+   "Kithicor Forest",
+   "Misty Thicket",
+   "West Commonlands"
+  ],
   "era": "Classic",
   "repeatable": true
  },
@@ -19832,6 +20142,26 @@
   "repeatable": false
  },
  {
+  "name": "Phosphorous Powder for Zok Zribb",
+  "url": "https://eqlwiki.com/Phosphorous_Powder_for_Zok_Zribb",
+  "startZone": "Rathe Mountains",
+  "questGiver": "Zok Zribb",
+  "minLevel": 1,
+  "classes": "All",
+  "items": [],
+  "rewards": [],
+  "categories": [
+   "All Classes Quests",
+   "Rathe Mountains",
+   "Repeatable Turn-in Quests"
+  ],
+  "relatedZones": [
+   "Lower Guk"
+  ],
+  "era": "Classic",
+  "repeatable": true
+ },
+ {
   "name": "Pickled Frogloks",
   "url": "https://eqlwiki.com/Pickled_Frogloks",
   "startZone": "Oggok",
@@ -19894,15 +20224,14 @@
    "Aviak Feather",
    "Conch Shell",
    "Fishing Spear",
-   "Kiola Nut",
-   "Pirate's Earring"
+   "Kiola Nut"
   ],
   "categories": [
    "All Classes Quests",
    "Ocean of Tears"
   ],
   "relatedZones": [],
-  "era": "",
+  "era": "Classic",
   "repeatable": false
  },
  {
@@ -20156,7 +20485,7 @@
   "relatedZones": [
    "Plane of Sky"
   ],
-  "era": "Sky",
+  "era": "",
   "repeatable": false
  },
  {
@@ -20994,6 +21323,10 @@
     "qty": 1
    },
    {
+    "name": "Encrypted Document",
+    "qty": 1
+   },
+   {
     "name": "Hieroglyph Translations",
     "qty": 1
    },
@@ -21166,10 +21499,6 @@
   "items": [
    {
     "name": "A Glimmering Fairie Wing",
-    "qty": 1
-   },
-   {
-    "name": "A Wooden Heart",
     "qty": 1
    },
    {
@@ -22125,6 +22454,32 @@
   "repeatable": false
  },
  {
+  "name": "Rathe Mountains Spiders",
+  "url": "https://eqlwiki.com/Rathe_Mountains_Spiders",
+  "startZone": "",
+  "questGiver": "Exterminator Galub",
+  "minLevel": 1,
+  "classes": "ALL",
+  "items": [
+   {
+    "name": "Spiderling Eye",
+    "qty": 1
+   }
+  ],
+  "rewards": [
+   "Faction"
+  ],
+  "categories": [
+   "All Classes Quests",
+   "The Rathe Mountains"
+  ],
+  "relatedZones": [
+   "The Rathe Mountains"
+  ],
+  "era": "Classic",
+  "repeatable": false
+ },
+ {
   "name": "Rathmana's Traveling Offer",
   "url": "https://eqlwiki.com/Rathmana%27s_Traveling_Offer",
   "startZone": "Southern Desert of Ro",
@@ -22522,6 +22877,28 @@
   "repeatable": false
  },
  {
+  "name": "Renouncing Your Faith",
+  "url": "https://eqlwiki.com/Renouncing_Your_Faith",
+  "startZone": "",
+  "questGiver": "Emissary of Zebuxoruk",
+  "minLevel": 46,
+  "classes": "All",
+  "items": [],
+  "rewards": [
+   "Agnostic"
+  ],
+  "categories": [
+   "All Classes Quests",
+   "Oasis of Marr"
+  ],
+  "relatedZones": [
+   "Plane of Fear",
+   "Plane of Hate"
+  ],
+  "era": "Classic",
+  "repeatable": false
+ },
+ {
   "name": "Request of the Arcane",
   "url": "https://eqlwiki.com/Request_of_the_Arcane",
   "startZone": "Temple of Veeshan",
@@ -22740,7 +23117,7 @@
    "Permafrost",
    "Solusek's Eye"
   ],
-  "era": "Temple",
+  "era": "Classic",
   "repeatable": false
  },
  {
@@ -23140,6 +23517,10 @@
     "qty": 1
    },
    {
+    "name": "Mammoth Skin",
+    "qty": 1
+   },
+   {
     "name": "Never Stop Chopping",
     "qty": 1
    },
@@ -23149,6 +23530,10 @@
    },
    {
     "name": "Sealed Note",
+    "qty": 1
+   },
+   {
+    "name": "Sparkle",
     "qty": 1
    },
    {
@@ -23406,7 +23791,16 @@
   "questGiver": "Vilissia",
   "minLevel": 28,
   "classes": "Wizard",
-  "items": [],
+  "items": [
+   {
+    "name": "Lizardscale Cloak",
+    "qty": 1
+   },
+   {
+    "name": "Rune of Scale",
+    "qty": 1
+   }
+  ],
   "rewards": [
    "Runescale Cloak"
   ],
@@ -24462,10 +24856,6 @@
   "classes": "Necromancer",
   "items": [
    {
-    "name": "A Werebat Wing",
-    "qty": 1
-   },
-   {
     "name": "Eye of Shadow",
     "qty": 1
    },
@@ -24498,7 +24888,7 @@
    "Unrest",
    "Upper Guk"
   ],
-  "era": "Temple",
+  "era": "Classic",
   "repeatable": false
  },
  {
@@ -25258,7 +25648,7 @@
    "Shaman Quests"
   ],
   "relatedZones": [],
-  "era": "",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -25280,7 +25670,7 @@
    "The Overthere"
   ],
   "relatedZones": [],
-  "era": "",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -25302,7 +25692,7 @@
    "Shaman Quests"
   ],
   "relatedZones": [],
-  "era": "",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -25447,7 +25837,9 @@
    }
   ],
   "rewards": [
-   "Cast-Iron Rapier"
+   "Bronze_Dagger",
+   "Cast-Iron Rapier",
+   "Fishing Spear"
   ],
   "categories": [
    "Bard Quests",
@@ -25617,7 +26009,7 @@
    "Erudin Palace"
   ],
   "relatedZones": [],
-  "era": "",
+  "era": "Classic",
   "repeatable": false
  },
  {
@@ -25625,7 +26017,7 @@
   "url": "https://eqlwiki.com/Shovel_Of_Ponz_Quest",
   "startZone": "Temple of Solusek Ro",
   "questGiver": "Vira",
-  "minLevel": 33,
+  "minLevel": 20,
   "classes": "Magician",
   "items": [
    {
@@ -25654,7 +26046,7 @@
    "Temple of Solusek Ro"
   ],
   "relatedZones": [],
-  "era": "Temple",
+  "era": "Classic",
   "repeatable": false
  },
  {
@@ -25747,6 +26139,10 @@
    },
    {
     "name": "Box For Bones",
+    "qty": 1
+   },
+   {
+    "name": "Box of Bones",
     "qty": 1
    }
   ],
@@ -26003,7 +26399,6 @@
    "Soil of Underfoot"
   ],
   "categories": [
-   "Inventory Items",
    "Paladin Quests",
    "Ranger Quests"
   ],
@@ -26037,6 +26432,22 @@
   "relatedZones": [
    "Greater Faydark",
    "Lesser Faydark"
+  ],
+  "era": "Classic",
+  "repeatable": false
+ },
+ {
+  "name": "Soldier's Brooch Quest",
+  "url": "https://eqlwiki.com/Soldier%27s_Brooch_Quest",
+  "startZone": "Rathe Mountains",
+  "questGiver": "Gaz Commander Faltip",
+  "minLevel": 0,
+  "classes": "All",
+  "items": [],
+  "rewards": [],
+  "categories": [],
+  "relatedZones": [
+   "Rathe Mountains"
   ],
   "era": "Classic",
   "repeatable": false
@@ -26091,6 +26502,24 @@
    "Southern Karana"
   ],
   "era": "",
+  "repeatable": false
+ },
+ {
+  "name": "Something Fishy",
+  "url": "https://eqlwiki.com/Something_Fishy",
+  "startZone": "",
+  "questGiver": "Nikko Canti",
+  "minLevel": 0,
+  "classes": "ALL",
+  "items": [],
+  "rewards": [
+   "Alchemical Solution"
+  ],
+  "categories": [
+   "Lake Nerius"
+  ],
+  "relatedZones": [],
+  "era": "Classic",
   "repeatable": false
  },
  {
@@ -26678,7 +27107,16 @@
   "questGiver": "Sulgar",
   "minLevel": 35,
   "classes": "Wizard",
-  "items": [],
+  "items": [
+   {
+    "name": "Staff of the Wheel",
+    "qty": 1
+   },
+   {
+    "name": "Star of Eyes",
+    "qty": 1
+   }
+  ],
   "rewards": [
    "Spell: Ice Comet",
    "Staff of the Wheel",
@@ -26700,7 +27138,7 @@
    "Qeynos Aqueducts",
    "Unrest"
   ],
-  "era": "",
+  "era": "Classic",
   "repeatable": false
  },
  {
@@ -27219,7 +27657,19 @@
     "qty": 1
    },
    {
+    "name": "Bayle List II",
+    "qty": 1
+   },
+   {
     "name": "Bayle List III",
+    "qty": 1
+   },
+   {
+    "name": "Mammoth's Hide",
+    "qty": 1
+   },
+   {
+    "name": "Page 30 of a Book",
     "qty": 1
    }
   ],
@@ -27239,6 +27689,35 @@
    "Surefall Glade"
   ],
   "era": "",
+  "repeatable": false
+ },
+ {
+  "name": "The Betrayer",
+  "url": "https://eqlwiki.com/The_Betrayer",
+  "startZone": "",
+  "questGiver": "Lady Sileniu Everling",
+  "minLevel": 0,
+  "classes": "ALL",
+  "items": [
+   {
+    "name": "Blood's Unity",
+    "qty": 1
+   },
+   {
+    "name": "Nektropos Great Room Key",
+    "qty": 1
+   }
+  ],
+  "rewards": [
+   "Blood's Unity"
+  ],
+  "categories": [
+   "Nektropos Castle"
+  ],
+  "relatedZones": [
+   "Nektropos Castle"
+  ],
+  "era": "Classic",
   "repeatable": false
  },
  {
@@ -27621,12 +28100,7 @@
   "questGiver": "Weligon Steelherder",
   "minLevel": 30,
   "classes": "Paladin",
-  "items": [
-   {
-    "name": "A Sealed List",
-    "qty": 1
-   }
-  ],
+  "items": [],
   "rewards": [
    "Deep Six Cutlass"
   ],
@@ -27750,7 +28224,12 @@
     "qty": 1
    }
   ],
-  "rewards": [],
+  "rewards": [
+   "Bronze Flail",
+   "Bronze Mace",
+   "Bronze Warhammer",
+   "Round Shield"
+  ],
   "categories": [
    "North Qeynos"
   ],
@@ -28697,6 +29176,26 @@
   "repeatable": false
  },
  {
+  "name": "The Lost Snake",
+  "url": "https://eqlwiki.com/The_Lost_Snake",
+  "startZone": "",
+  "questGiver": "Animal Trainer Visop",
+  "minLevel": 1,
+  "classes": "ALL",
+  "items": [],
+  "rewards": [
+   "Trainer's Bauble"
+  ],
+  "categories": [
+   "Rathe Mountains"
+  ],
+  "relatedZones": [
+   "Rathe Mountains"
+  ],
+  "era": "Classic",
+  "repeatable": false
+ },
+ {
   "name": "The Lost Tome",
   "url": "https://eqlwiki.com/The_Lost_Tome",
   "startZone": "Plane of Growth",
@@ -29155,7 +29654,15 @@
   "classes": "All",
   "items": [
    {
+    "name": "Bayle List II",
+    "qty": 1
+   },
+   {
     "name": "Flask of Nitrates",
+    "qty": 1
+   },
+   {
+    "name": "Regurgitonic",
     "qty": 1
    }
   ],
@@ -29524,7 +30031,7 @@
     "qty": 1
    },
    {
-    "name": "Fire Beetle Eye",
+    "name": "Greater Lightstone",
     "qty": 1
    },
    {
@@ -29533,6 +30040,10 @@
    },
    {
     "name": "Ice Giant Toes",
+    "qty": 1
+   },
+   {
+    "name": "Mundane Shield",
     "qty": 1
    },
    {
@@ -29553,7 +30064,7 @@
    "Splitpaw Lair",
    "The Estate of Unrest"
   ],
-  "era": "Paineel",
+  "era": "Classic",
   "repeatable": false
  },
  {
@@ -29924,6 +30435,31 @@
   "repeatable": false
  },
  {
+  "name": "The Tragic Tale of House Everling",
+  "url": "https://eqlwiki.com/The_Tragic_Tale_of_House_Everling",
+  "startZone": "",
+  "questGiver": "Lord Ollix Everling",
+  "minLevel": 0,
+  "classes": "ALL",
+  "items": [
+   {
+    "name": "Blood's Unity",
+    "qty": 1
+   }
+  ],
+  "rewards": [
+   "Blood's Unity"
+  ],
+  "categories": [
+   "Nektropos Castle"
+  ],
+  "relatedZones": [
+   "Nektropos Castle"
+  ],
+  "era": "Classic",
+  "repeatable": false
+ },
+ {
   "name": "The Traitor",
   "url": "https://eqlwiki.com/The_Traitor",
   "startZone": "Freeport",
@@ -30122,7 +30658,7 @@
   "name": "The Visiting Priestess",
   "url": "https://eqlwiki.com/The_Visiting_Priestess",
   "startZone": "Najena",
-  "questGiver": "A Visiting Priestess",
+  "questGiver": "a visiting priestess",
   "minLevel": 30,
   "classes": "All except BRD ROG NEC WIZ MAG ENC",
   "items": [
@@ -30226,7 +30762,7 @@
   "startZone": "Neriak",
   "questGiver": "Loveal S`Nez",
   "minLevel": 20,
-  "classes": "Necromancer, Shadow Knight",
+  "classes": "Shadow Knight",
   "items": [
    {
     "name": "Mallet Head",
@@ -30250,11 +30786,9 @@
    }
   ],
   "rewards": [
-   "Reaper of the Dead",
-   "Thex Mallet"
+   "Reaper of the Dead"
   ],
   "categories": [
-   "Necromancer Quests",
    "Neriak Third Gate",
    "Shadow Knight Quests"
   ],
@@ -30271,7 +30805,12 @@
   "questGiver": "The Kerran Sha`rr",
   "minLevel": 1,
   "classes": "All",
-  "items": [],
+  "items": [
+   {
+    "name": "Heretic Insurrection Orders",
+    "qty": 1
+   }
+  ],
   "rewards": [
    "Talisman of Kejaar Kerrath"
   ],
@@ -30906,10 +31445,19 @@
    {
     "name": "Bone Chips",
     "qty": 1
+   },
+   {
+    "name": "Spider Venom Sac",
+    "qty": 1
+   },
+   {
+    "name": "Wolf Meat",
+    "qty": 1
    }
   ],
   "rewards": [],
   "categories": [
+   "Factions",
    "Neriak Commons"
   ],
   "relatedZones": [
@@ -31247,7 +31795,7 @@
   "startZone": "Greater Faydark",
   "questGiver": "Tylfon",
   "minLevel": 1,
-  "classes": "Bard, Enchanter, Magician, Necromancer, Ranger, Rogue, Shadow Knight, Warrior, Wizard",
+  "classes": "Rogue",
   "items": [
    {
     "name": "Rusty Dagger",
@@ -31258,16 +31806,8 @@
    "Tarnished Dagger"
   ],
   "categories": [
-   "Bard Quests",
-   "Enchanter Quests",
    "Greater Faydark",
-   "Magician Quests",
-   "Necromancer Quests",
-   "Ranger Quests",
-   "Rogue Quests",
-   "Shadow Knight Quests",
-   "Warrior Quests",
-   "Wizard Quests"
+   "Rogue Quests"
   ],
   "relatedZones": [
    "Greater Faydark"
@@ -31439,6 +31979,37 @@
    "Eastern Wastes"
   ],
   "era": "Velious",
+  "repeatable": false
+ },
+ {
+  "name": "Unfortunate News",
+  "url": "https://eqlwiki.com/Unfortunate_News",
+  "startZone": "",
+  "questGiver": "",
+  "minLevel": 0,
+  "classes": "ALL",
+  "items": [
+   {
+    "name": "A Curt Dismissal",
+    "qty": 1
+   },
+   {
+    "name": "Exorbitant Commission",
+    "qty": 1
+   },
+   {
+    "name": "Ordination of Might",
+    "qty": 1
+   }
+  ],
+  "rewards": [
+   "Half Dark Elf"
+  ],
+  "categories": [
+   "Lake Nerius"
+  ],
+  "relatedZones": [],
+  "era": "Classic",
   "repeatable": false
  },
  {
@@ -31755,7 +32326,16 @@
   "questGiver": "Frenway Marthank",
   "minLevel": 1,
   "classes": "All",
-  "items": [],
+  "items": [
+   {
+    "name": "Bayle List II",
+    "qty": 1
+   },
+   {
+    "name": "Mammoth's Hide",
+    "qty": 1
+   }
+  ],
   "rewards": [
    "Faction"
   ],
@@ -32634,10 +33214,48 @@
   "repeatable": false
  },
  {
+  "name": "What Happened Here?",
+  "url": "https://eqlwiki.com/What_Happened_Here%3F",
+  "startZone": "New Sebilis Expedition",
+  "questGiver": "Commander Riteb (Warrior Guildmaster)",
+  "minLevel": 1,
+  "classes": "Beastlord, Monk, Necromancer, Shadow Knight, Shaman, Warrior",
+  "items": [],
+  "rewards": [
+   "New Sebilisian Bindings",
+   "New Sebilisian Expedition"
+  ],
+  "categories": [
+   "New Sebilis Expedition"
+  ],
+  "relatedZones": [],
+  "era": "",
+  "repeatable": false
+ },
+ {
+  "name": "What's going on here",
+  "url": "https://eqlwiki.com/What%27s_going_on_here",
+  "startZone": "",
+  "questGiver": "Dorian G`Wyn",
+  "minLevel": 1,
+  "classes": "ALL / Berserker, Bard, Beastlord, Cleric, Druid, Enchanter, Magician, Monk, Necromancer, Paladin, Ranger, Rogue, Shaman, Shadow Knight, Warrior, Wizard",
+  "items": [],
+  "rewards": [
+   "Call for Aid",
+   "Nerius Trade Association"
+  ],
+  "categories": [
+   "Lake Nerius"
+  ],
+  "relatedZones": [],
+  "era": "",
+  "repeatable": false
+ },
+ {
   "name": "White Dragonscale Cloak Quest",
   "url": "https://eqlwiki.com/White_Dragonscale_Cloak_Quest",
   "startZone": "Rathe Mountains",
-  "questGiver": "Karam Dragonforge",
+  "questGiver": "Karam Dragonforge (4109, 918)",
   "minLevel": 45,
   "classes": "All",
   "items": [
@@ -33159,7 +33777,7 @@
    "Wizard Quests"
   ],
   "relatedZones": [],
-  "era": "",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -33181,7 +33799,7 @@
    "Wizard Quests"
   ],
   "relatedZones": [],
-  "era": "",
+  "era": "Kunark",
   "repeatable": false
  },
  {
@@ -33500,7 +34118,7 @@
   "relatedZones": [
    "Nektulos Forest"
   ],
-  "era": "",
+  "era": "Classic",
   "repeatable": false
  },
  {
@@ -33606,10 +34224,6 @@
   "minLevel": 1,
   "classes": "ALL (designed for Paladin)",
   "items": [
-   {
-    "name": "A Spider Venom Sac",
-    "qty": 1
-   },
    {
     "name": "Bog Juice",
     "qty": 1
