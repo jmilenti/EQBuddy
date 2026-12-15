@@ -1,9 +1,9 @@
 # Fade-message catalog report
 
-- spells in harvest: 1929
-- curated entries kept: 61 (+110 harvested candidate spells unioned in)
-- generated entries: 325
-- total catalog: 386 messages, 902 spell candidates
+- spells in harvest: 2123
+- curated entries kept: 61 (+127 harvested candidate spells unioned in)
+- generated entries: 360
+- total catalog: 421 messages, 1015 spell candidates
 
 ## Excluded
 

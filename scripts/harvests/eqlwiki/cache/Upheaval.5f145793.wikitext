@@ -1,4 +1,5 @@
-<noinclude>{{Classic Era}}</noinclude>{{Spellpagesmart|
+{{Classic Era}}
+{{Spellpagesmart|
 
 | spellname = Upheaval
 | spellicon = 161
@@ -14,7 +15,8 @@
 
 | slots = 
 
-{{SpellSlotRowSmart | 1 | Decrease Hitpoints by 618 (L48) to 638 (L50) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 1 | Decrease Hitpoints by 618 (L48) to 688 (L55) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 2 | Hits up to 8 targets | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 
 | skill = [[Skill Evocation | Evocation]]
 
@@ -34,14 +36,8 @@
 
 | where_to_obtain = 
 
-* Kunark Level 50+ Mob Drop
-
-==Related Quests==
-
-* [[Cleric Spells (Good)]]
-* [[Cleric Spells (Evil)]]
-* [[Druid Spells]]
-| TableLocations = Quest
-| TableEra = {{{TableEra|Kunark}}}
-
+<ul>
+<li>[[Cleric#Spell Vendors|Cleric Spell Vendors]]</li>
+<li>[[Druid#Spell Vendors|Druid Spell Vendors]]</li>
+</ul>
 }}

@@ -8,6 +8,7 @@
 | slots = 
 
 {{SpellSlotRow | 1 | Decrease STR by 22 (L34) to 30 (L50) }}
+{{SpellSlotRow | 2 | Hits up to 8 targets }}
 
 | skill = [[Skill Alteration | Alteration]]
 
@@ -26,5 +27,9 @@
 | msg_wears_off = You feel your strength return.
 
 | where_to_obtain = 
+
+<ul>
+<li>[[Necromancer#Spell Vendors|Necromancer Spell Vendors]]</li>
+</ul>
 
 }}

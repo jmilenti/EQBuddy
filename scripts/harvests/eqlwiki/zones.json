@@ -7,15 +7,15 @@
  ],
  "Blackburrow": [
   "Qeynos Hills",
-  "Everfrost Peaks"
+  "Everfrost Peaks",
+  "Jaggedpine Forest"
  ],
  "Burning Wood": [
   "Frontier Mountains",
   "Dreadlands",
   "Skyfire Mountains",
   "Chardok",
-  "Chardok (Post-Revamp)",
-  "Chardok (Pre-Revamp)"
+  "Chardok (Post-Revamp)"
  ],
  "Butcherblock Mountains": [
   "Greater Faydark",
@@ -34,10 +34,10 @@
  "Cazic Thule (Zone)": [
   "Feerrott"
  ],
- "Chardok (Post-Revamp)": [
+ "Chardok": [
   "Burning Wood"
  ],
- "Chardok (Pre-Revamp)": [
+ "Chardok (Post-Revamp)": [
   "Burning Wood"
  ],
  "City of Mist": [
@@ -69,7 +69,8 @@
   "Burning Wood",
   "Frontier Mountains",
   "Firiona Vie",
-  "Karnor's Castle"
+  "Karnor's Castle",
+  "Tomar's Terrorfields"
  ],
  "East Commonlands": [
   "West Commonlands",
@@ -192,6 +193,11 @@
   "Southern Desert of Ro",
   "The Feerrott"
  ],
+ "Jaggedpine Forest": [
+  "Blackburrow",
+  "Nedaria's Landing",
+  "Surefall Glade"
+ ],
  "Kael Drakkel": [
   "Eastern Wastes",
   "Wakening Land"
@@ -222,11 +228,18 @@
  "Kurn's Tower": [
   "Field of Bone"
  ],
+ "Lake Nerius": [
+  "Nektropos Castle",
+  "Nektulos Forest",
+  "Nektropos Undercrofts",
+  "The Nektropos Undercroft"
+ ],
  "Lake of Ill Omen": [
   "Cabilis",
   "Firiona Vie",
   "Frontier Mountains",
-  "Warsliks Woods"
+  "Warsliks Woods",
+  "Tomar's Terrorfields"
  ],
  "Lake Rathetear": [
   "Southern Plains of Karana",
@@ -268,10 +281,20 @@
  "Najena": [
   "Lavastorm Mountains"
  ],
+ "Nektropos Castle": [
+  "Lake Nerius",
+  "Nektropos Undercrofts",
+  "The Nektropos Undercroft"
+ ],
+ "Nektropos Undercrofts": [
+  "Lake Nerius",
+  "Nektropos Castle"
+ ],
  "Nektulos Forest": [
   "Neriak",
   "East Commonlands",
-  "Lavastorm Mountains"
+  "Lavastorm Mountains",
+  "Lake Nerius"
  ],
  "Neriak": [
   "Nektulos Forest"
@@ -401,13 +424,15 @@
   "The Warrens"
  ],
  "Surefall Glade": [
-  "Qeynos Hills"
+  "Qeynos Hills",
+  "Jaggedpine Forest"
  ],
  "Swamp of No Hope": [
   "Cabilis",
   "Field of Bone",
   "Firiona Vie",
-  "Trakanon's Teeth"
+  "Trakanon's Teeth",
+  "Tomar's Terrorfields"
  ],
  "Temple of Droga": [
   "Mines of Nurga",
@@ -434,6 +459,10 @@
   "Paineel",
   "Neriak Third Gate",
   "Erudin"
+ ],
+ "The Nektropos Undercroft": [
+  "Nektropos Castle",
+  "Lake Nerius"
  ],
  "The Northern Desert of Ro": [
   "East Freeport",
@@ -471,6 +500,11 @@
   "Firiona Vie",
   "Oasis of Marr",
   "The Overthere"
+ ],
+ "Tomar's Terrorfields": [
+  "Lake of Ill Omen",
+  "Swamp of No Hope",
+  "Dreadlands"
  ],
  "Tower of Frozen Shadow": [
   "Iceclad Ocean"

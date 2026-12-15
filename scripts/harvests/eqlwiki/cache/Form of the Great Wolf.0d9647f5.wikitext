@@ -1,7 +1,8 @@
+{{Classic Era}}
 {{Spellpagesmart|
 
 | spellname = Form of the Great Wolf
-| spellicon = T
+| spellicon = 81
 | description = Fills you with the spirit of the wild, allowing you to take the form a wolf and granting *100%N.
 | Table = {{{Table|0}}}
 | TableLevel = {{{TableLevel|}}}
@@ -18,6 +19,7 @@
 {{SpellSlotRowSmart | 2 | Increase Movement Speed by 57% (L44) to 60% (L50) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 {{SpellSlotRowSmart | 3 | Increase ATK by 45 (L44) to 51 (L50) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 {{SpellSlotRowSmart | 4 | Ultravision(1) | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
+{{SpellSlotRowSmart | 5 | 100% chance · Illusion Benefit Dena | simple = {{#ifeq:{{{Table|0}}}|0|0|1}} }}
 
 | skill = [[Skill Alteration | Alteration]]
 
@@ -37,13 +39,8 @@
 
 | where_to_obtain = 
 
-{{SpellWhereTable|
-{{SpellWhereRowB | [[Greater Faydark]] | [[Horth Evergreen]] | Kelethin Druid Guild | (-640,219) }}
-{{SpellWhereRow  | [[Rivervale]] | [[Torth Largefoot]] | Druid Guild | (-32,-384) }}
-{{SpellWhereRowB | [[Surefall Glade]] | [[Arrivae Valleren]] | Druid Guild | (-156,-300) }}
-}}
-
-| TableLocations = Kelethin<br/>Rivervale<br/>Surefall
-| TableEra = {{{TableEra|Classic}}}
+<ul>
+<li>[[Druid#Spell Vendors|Druid Spell Vendors]]</li>
+</ul>
 }}
 [[Category: Illusions]]
